@@ -56,7 +56,7 @@ The author is grateful to Jean-François Vanhumbeeck (`CRM Group <www.crmgroup.b
 
 Screenshots
 -------------
-.. figure:: https://github.com/DavidMercier/TriDiMap/blob/master/doc/_pictures/MTS_example1_25x25_H_GUI_00.png
+.. figure: https://github.com/DavidMercier/TriDiMap/blob/master/doc/_pictures/MTS_example1_25x25_H_GUI_00.png
    :scale: 50 %
    :align: center
    
